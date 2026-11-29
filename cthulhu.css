@@ -5,7 +5,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/lst-css
-   Version 0.11 preview
+   Version 0.12 preview
    Base    Site style must be set to "Galactic".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -5160,8 +5160,8 @@ html body main.page__home > article > section.chatV2 > .panel__body{height:100% 
 html body main.page__home > article > section.chatV2 .chatV2__layout{height:100% !important;min-height:0 !important;max-height:none !important;}
 html body main.page__home > article > section.chatV2 .chatV2__layout{grid-template-columns:52px minmax(0,1fr) !important;position:relative !important;}
 html body main.page__home > article > section.chatV2 .chatV2__layout > .chatV2__main{grid-column:2 !important;min-width:0 !important;}
-html body main.page__home > article > section.chatV2 .chatV2__layout:not(.is-sidebar-collapsed) > aside.chatV2__sidebar{position:absolute !important;left:0 !important;top:0 !important;bottom:0 !important;width:min(280px,78%) !important;height:auto !important;z-index:4 !important;background:var(--at-bg2) !important;box-shadow:14px 0 34px rgba(0,0,0,.65) !important;}
-html body main.page__home > article > section.chatV2 .chatV2__layout:not(.is-members-collapsed) > aside.chatV2__members{position:absolute !important;right:0 !important;top:0 !important;bottom:0 !important;width:min(260px,74%) !important;height:auto !important;z-index:4 !important;background:var(--at-bg2) !important;box-shadow:-14px 0 34px rgba(0,0,0,.65) !important;}
+html body main.page__home > article > section.chatV2 .chatV2__layout:not(.is-sidebar-collapsed) > aside.chatV2__sidebar{position:absolute !important;left:0 !important;top:0 !important;bottom:0 !important;width:min(212px,62%) !important;height:auto !important;z-index:4 !important;background:var(--at-bg2) !important;box-shadow:14px 0 34px rgba(0,0,0,.65) !important;}
+html body main.page__home > article > section.chatV2 .chatV2__layout:not(.is-members-collapsed) > aside.chatV2__members{position:absolute !important;right:0 !important;top:0 !important;bottom:0 !important;width:min(224px,64%) !important;height:auto !important;z-index:4 !important;background:var(--at-bg2) !important;box-shadow:-14px 0 34px rgba(0,0,0,.65) !important;}
 html body main.page__home > article > section.chatV2 .chatV2__layout.is-sidebar-collapsed .chatV2__rail{padding-left:2px !important;padding-right:0 !important;}
 html body main.page__home > article > section.chatV2 .chatV2__layout.is-sidebar-collapsed .chatV2__railList{padding:5px 6px 5px 4px !important;overflow-x:hidden !important;box-sizing:content-box !important;width:40px !important;}
 html body main.page__home > article > section.chatV2 .chatV2__layout.is-members-collapsed > aside.chatV2__members{position:absolute !important;top:0 !important;right:0 !important;width:44px !important;height:48px !important;min-height:0 !important;background:transparent !important;border:0 !important;z-index:2 !important;overflow:hidden !important;}
