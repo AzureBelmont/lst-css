@@ -5,7 +5,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/lst-css
-   Version 0.6 preview
+   Version 0.7 preview
    Base    Site style must be set to "Galactic".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -5128,7 +5128,22 @@ html body nav.top-nav > ul.top-nav__main-menus > a.top-nav__advent::after{conten
 html body:has(> main[class*="page__torrent--index"]) nav.top-nav > ul.top-nav__main-menus > li > a[href$="/torrents"],html body:has(> main[class*="page__torrent--show"]) nav.top-nav > ul.top-nav__main-menus > li > a[href$="/torrents"],html body:has(> main[class*="page__torrent-similar"]) nav.top-nav > ul.top-nav__main-menus > li > a[href$="/torrents"],html body:has(> main[class*="page__request"]) nav.top-nav > ul.top-nav__main-menus > li > a[href$="/requests"],html body:has(> main[class*="page__torrent--create"]) nav.top-nav > ul.top-nav__main-menus > li > a[href*="/upload"],html body:has(> main[class*="page__advent"]) nav.top-nav > ul.top-nav__main-menus > a.top-nav__advent{background:rgba(98,214,244,.12) !important;color:var(--at-accent) !important; -webkit-text-fill-color: currentColor !important;}
 }
 @media (min-width:1400px){
-html body main.torrent-show-page > article{grid-template-columns:minmax(0,1fr) !important;}
+html body main.torrent-show-page > article{grid-template-columns:minmax(0,1fr) clamp(340px,24vw,440px) !important;align-content:start !important;grid-auto-rows:min-content !important;}
+html body main.torrent-show-page > article > section.torrent-meta{grid-column:2 !important;grid-row:1 / span 60 !important;position:sticky !important;top:calc(var(--bar) + 10px) !important;max-height:calc(100vh - var(--bar) - 20px) !important;overflow-x:hidden !important;overflow-y:auto !important;scrollbar-width:thin;margin:0 !important;border:1px solid rgba(170,226,240,.09) !important;border-radius:16px !important;background:var(--at-bg2) !important;box-shadow:0 24px 60px -34px rgba(0,0,0,.9) !important;}
+html body main.torrent-show-page section.torrent-meta > .torrent-meta__backdrop{position:absolute !important;inset:0 !important;width:100% !important;height:340px !important;object-fit:cover !important;opacity:.35 !important;-webkit-mask-image:linear-gradient(#000 40%,transparent) !important;mask-image:linear-gradient(#000 40%,transparent) !important;}
+html body main.torrent-show-page section.torrent-meta > .torrent-meta__container{flex-direction:column !important;align-items:stretch !important;gap:12px !important;padding:18px !important;height:auto !important;min-height:0 !important;}
+html body main.torrent-show-page .torrent-meta__poster-link{align-self:center !important;width:230px !important;max-width:100% !important;height:auto !important;flex:none !important;}
+html body main.torrent-show-page .torrent-meta__poster-link img{width:100% !important;height:auto !important;border-radius:12px !important;}
+html body main.torrent-show-page .torrent-meta__content{width:100% !important;min-width:0 !important;gap:10px !important;flex:none !important;height:auto !important;}
+html body main.torrent-show-page .torrent-meta__header{justify-content:center !important;text-align:center !important;position:static !important;}
+html body main.torrent-show-page .torrent-meta__title-link{text-align:center !important;}
+html body main.torrent-show-page .torrent-meta__actions{position:absolute !important;top:12px !important;right:12px !important;}
+html body main.torrent-show-page .torrent-meta__tags,html body main.torrent-show-page .torrent-meta__external-ids{justify-content:center !important;flex-wrap:wrap !important;row-gap:6px !important;}
+html body main.torrent-show-page .torrent-meta__expand-btn{display:none !important;}
+html body main.torrent-show-page .torrent-meta__details{height:auto !important;}
+html body main.torrent-show-page .torrent-meta__details-content{display:block !important;height:auto !important;max-height:none !important;overflow:visible !important;opacity:1 !important;visibility:visible !important;transform:none !important;}
+html body main.torrent-show-page .torrent-meta__credits-grid{grid-template-columns:minmax(0,1fr) !important;}
+html body main.torrent-show-page .torrent-meta__info-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important;}
 }
 @media (min-width:1600px){
 html body main.page__home > article{grid-template-columns:minmax(0,1fr) clamp(420px,30vw,560px) !important;}
@@ -5141,3 +5156,7 @@ html body main.page__home > article > section.chatV2 .chatV2__layout.is-sidebar-
 html body main.page__home > article > section.chatV2 .chatV2__messagesViewport{overflow-x:hidden !important;}
 html body main.page__home > article > section.chatV2 .chatV2__messagesViewport img,html body main.page__home > article > section.chatV2 .chatV2__imageWrap{max-width:100% !important;height:auto !important;}
 }
+html body .panel__header:has(> .panel__subtitle){padding-right:20px !important;gap:10px !important;}
+html body .panel__header:has(> .donation-sidebar__subtitle){padding-right:16px !important;gap:8px !important;}
+html body .panel__header > .donation-sidebar__heading{font-size:15px !important;min-width:0 !important;flex:1 1 auto !important;}
+html body .panel__header > .donation-sidebar__subtitle{flex:none !important;margin:0 !important;}
