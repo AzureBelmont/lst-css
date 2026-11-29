@@ -6,7 +6,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/lst-css
-   Version 0.3 preview
+   Version 0.4 preview
    Base    Site style must be set to "Galactic".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -5163,7 +5163,7 @@ html body .profile-section__content .privacy-preview__stat-value{flex:0 1 80px !
 html body .featured-carousel__scroller::-webkit-scrollbar,html body .trending-carousel__scroller::-webkit-scrollbar{height:5px !important;}
 html body section.chatV2 .chatV2__layout.is-sidebar-collapsed .chatV2__rail{padding-left:2px !important;padding-right:0 !important;}
 html body section.chatV2 .chatV2__layout.is-sidebar-collapsed .chatV2__railList{padding:5px 6px 5px 4px !important;overflow-x:hidden !important;box-sizing:content-box !important;width:40px !important;}
-html body section.chatV2 .chatV2__messagesViewport img,html body section.chatV2 .chatV2__imageWrap{max-width:100% !important;}
+html body section.chatV2 .chatV2__imageWrap,html body section.chatV2 .chatV2__imageWrap img:not(.joypixels):not([class*="emote"]):not([class*="emoji"]),html body section.chatV2 .chatV2__messagesViewport img.img-responsive:not(.joypixels):not([class*="emote"]):not([class*="emoji"]){max-width:100% !important;}
 html body section.chatV2 .chatV2__imageWrap,html body section.chatV2 .chatV2__imageWrap img:not(.joypixels):not([class*="emote"]):not([class*="emoji"]),html body section.chatV2 .chatV2__messagesViewport img.img-responsive:not(.joypixels):not([class*="emote"]):not([class*="emoji"]){height:auto !important;}
 html body img.chatV2__avatar,html body .chatV2__avatar,html body img.chatV2__replyAvatar,html body .chatV2__messageAvatar img{border-radius:var(--chatv2-avatar-radius,10%) !important;}
 html body img.chatV2__userIcon{border-radius:0 !important;object-fit:fill !important;}
