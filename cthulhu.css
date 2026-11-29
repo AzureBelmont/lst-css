@@ -5,7 +5,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/lst-css
-   Version 0.14 preview
+   Version 0.15 preview
    Base    Site style must be set to "Galactic".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -5175,7 +5175,7 @@ html body main.page__home > article > section.chatV2 .chatV2__layout.is-members-
 html body main.page__home > article > section.chatV2 .chatV2__layout.is-members-collapsed .chatV2__columnHeader{padding-right:46px !important;}
 html body main.page__home > article > section.chatV2 .chatV2__messagesViewport{overflow-x:hidden !important;}
 html body main.page__home > article > section.chatV2 .chatV2__messagesViewport img,html body main.page__home > article > section.chatV2 .chatV2__imageWrap{max-width:100% !important;}
-html body main.page__home > article > section.chatV2 .chatV2__imageWrap,html body main.page__home > article > section.chatV2 .chatV2__imageWrap img,html body main.page__home > article > section.chatV2 .chatV2__messagesViewport img.img-responsive{height:auto !important;}
+html body main.page__home > article > section.chatV2 .chatV2__imageWrap,html body main.page__home > article > section.chatV2 .chatV2__imageWrap img:not(.joypixels):not([class*="emote"]):not([class*="emoji"]),html body main.page__home > article > section.chatV2 .chatV2__messagesViewport img.img-responsive:not(.joypixels):not([class*="emote"]):not([class*="emoji"]){height:auto !important;}
 }
 html body .panel__header:has(> .panel__subtitle){padding-right:20px !important;gap:10px !important;}
 html body .panel__header:has(> .donation-sidebar__subtitle){padding-right:16px !important;gap:8px !important;}
@@ -5191,3 +5191,5 @@ html body .profile-section__content > .profile-section__stats{grid-template-colu
 html body .profile-section__content .profile-mini-stat,html body .profile-section__content .privacy-preview__stat-row{min-width:0 !important;max-width:100% !important;}
 html body .profile-section__content .privacy-preview__stat-value{flex:0 1 80px !important;min-width:0 !important;}
 html body .featured-carousel__scroller::-webkit-scrollbar,html body .trending-carousel__scroller::-webkit-scrollbar{height:5px !important;}
+html body img.chatV2__avatar,html body .chatV2__avatar,html body img.chatV2__replyAvatar,html body .chatV2__messageAvatar img{border-radius:var(--chatv2-avatar-radius,10%) !important;}
+html body img.chatV2__userIcon{border-radius:0 !important;object-fit:fill !important;}
