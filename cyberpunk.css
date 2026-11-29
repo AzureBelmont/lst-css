@@ -1820,11 +1820,6 @@ html body .top-nav__site-logo{
 html body nav.top-nav img.top-nav__profile-image,
 html body img[class].top-nav__profile-image,
 html body .top-nav__profile-image,
-html body img.chatV2__avatar,
-html body .chatV2__avatar,
-html body img.chatV2__userIcon,
-html body img.chatV2__replyAvatar,
-html body .chatV2__messageAvatar img,
 html body .chatbox-message__aside img{
   border-radius: 50% !important;
   object-fit: cover !important;
@@ -3778,4 +3773,12 @@ html body li.pagination__next--disabled,
 html body li.pagination__previous--disabled:hover,
 html body li.pagination__next--disabled:hover{
   color: #79798a !important;
+}
+
+html body .chatV2__avatar.chatV2__avatar:not(#_),
+html body .chatV2__replyAvatar.chatV2__replyAvatar:not(#_),
+html body .chatV2__meAvatar.chatV2__meAvatar:not(#_),
+html body .chatV2__memberAvatar.chatV2__memberAvatar:not(#_),
+html body .chatV2__loadingAvatar.chatV2__loadingAvatar:not(#_){
+  border-radius: var(--chatv2-avatar-radius, 10%) !important;
 }
