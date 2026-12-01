@@ -3964,3 +3964,9 @@ html body .advent[data-plain="on"]{
 html body .panel__header:has(> .panel__subtitle){
   padding-right: 20px !important;
 }
+
+html body .top-nav__branding-mascot > i:not(.fa-duck),
+html body .top-nav__branding-mascot > i:not(.fa-duck)::before,
+html body .top-nav__branding-mascot > i:not(.fa-duck)::after{
+  -webkit-text-fill-color: currentColor !important;
+}

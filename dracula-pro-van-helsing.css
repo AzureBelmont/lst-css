@@ -3613,3 +3613,9 @@ html body li.pagination__previous--disabled:hover,
 html body li.pagination__next--disabled:hover{
   color: #637c95 !important;
 }
+
+html body .top-nav__branding-mascot > i:not(.fa-duck),
+html body .top-nav__branding-mascot > i:not(.fa-duck)::before,
+html body .top-nav__branding-mascot > i:not(.fa-duck)::after{
+  -webkit-text-fill-color: currentColor !important;
+}
