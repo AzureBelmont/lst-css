@@ -6,7 +6,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/lst-css
-   Version 1.1
+   Version 1.2
    Base    Site style must be set to "Galactic".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -4000,7 +4000,7 @@ html body .advent[data-plain="on"]{
     grid-row: 1 / span 60 !important;
     position: sticky !important;
     top: calc(var(--bar) + 10px) !important;
-    max-height: calc(100vh - var(--bar) - 20px) !important;
+    max-height: calc(100vh - var(--bar) - 20px - var(--al,0px)) !important;
     overflow-x: hidden !important;
     overflow-y: auto !important;
     grid-template-columns: minmax(0,1fr) !important;
@@ -4167,7 +4167,7 @@ html body .advent[data-plain="on"]{
     grid-row: 1 / span 60 !important;
     position: sticky !important;
     top: calc(var(--bar) + 10px) !important;
-    max-height: calc(100vh - var(--bar) - 20px) !important;
+    max-height: calc(100vh - var(--bar) - 20px - var(--al,0px)) !important;
     overflow-x: hidden !important;
     overflow-y: auto !important;
     margin: 0 !important;
@@ -4295,6 +4295,35 @@ html body .advent[data-plain="on"]{
   }
   html body header:has(.top-nav__icon-bar > li:nth-child(7)) nav.secondary-nav{
     right: calc(374px + var(--gut)) !important;
+  }
+}
+@media (min-width:1400px){
+  html body:has(> div.alerts > section.alert){
+    --al: 52px;
+  }
+  html body > div.alerts{
+    background: transparent !important;
+    gap: 6px !important;
+    padding: 10px 22px 0 !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    max-width: var(--col) !important;
+    box-sizing: border-box !important;
+  }
+  html body > div.alerts > section.alert{
+    min-height: 42px !important;
+    box-sizing: border-box !important;
+    padding: 6px 16px !important;
+    border: 1px solid rgba(190,208,240,.07) !important;
+    border-radius: 12px !important;
+    background: rgba(190,208,240,.035) !important;
+  }
+  html body > div.alerts > section.alert > .alert__content{
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: baseline !important;
+    justify-content: center !important;
+    gap: 2px 14px !important;
   }
 }
 
@@ -5127,7 +5156,7 @@ html body:has(> main[class*="page__torrent--index"]) nav.top-nav > ul.top-nav__m
 }
 @media (min-width:1400px){
 html body main:is(.torrent-show-page,.page__request--show) > article{grid-template-columns:minmax(0,1fr) clamp(340px,24vw,440px) !important;align-content:start !important;grid-auto-rows:min-content !important;}
-html body main:is(.torrent-show-page,.page__request--show) > article > section.torrent-meta{grid-column:2 !important;grid-row:1 / span 60 !important;position:sticky !important;top:calc(var(--bar) + 10px) !important;max-height:calc(100vh - var(--bar) - 20px) !important;overflow-x:hidden !important;overflow-y:auto !important;margin:0 !important;border:1px solid rgba(190,208,240,.09) !important;border-radius:16px !important;background:var(--at-bg2) !important;box-shadow:0 24px 60px -34px rgba(0,0,0,.9) !important;}
+html body main:is(.torrent-show-page,.page__request--show) > article > section.torrent-meta{grid-column:2 !important;grid-row:1 / span 60 !important;position:sticky !important;top:calc(var(--bar) + 10px) !important;max-height:calc(100vh - var(--bar) - 20px - var(--al,0px)) !important;overflow-x:hidden !important;overflow-y:auto !important;margin:0 !important;border:1px solid rgba(190,208,240,.09) !important;border-radius:16px !important;background:var(--at-bg2) !important;box-shadow:0 24px 60px -34px rgba(0,0,0,.9) !important;}
 html body main:is(.torrent-show-page,.page__request--show) section.torrent-meta > .torrent-meta__backdrop{position:absolute !important;inset:0 !important;width:100% !important;height:340px !important;object-fit:cover !important;opacity:.35 !important;-webkit-mask-image:linear-gradient(#000 40%,transparent) !important;mask-image:linear-gradient(#000 40%,transparent) !important;}
 html body main:is(.torrent-show-page,.page__request--show) section.torrent-meta > .torrent-meta__container{flex-direction:column !important;align-items:stretch !important;gap:12px !important;padding:18px !important;height:auto !important;min-height:0 !important;}
 html body main:is(.torrent-show-page,.page__request--show) .torrent-meta__poster-link{align-self:center !important;width:230px !important;max-width:100% !important;height:auto !important;flex:none !important;}
