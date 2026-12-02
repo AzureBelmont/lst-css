@@ -9,7 +9,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/lst-css
-   Version 0.3 preview
+   Version 0.4 preview
 
    Base    Site style must be set to "Light".
    Install Settings -> General -> External CSS Stylesheet
@@ -3993,6 +3993,10 @@ html body nav.top-nav a.top-nav__branding i.fa-duck{color:transparent !important
 html body nav.top-nav a.top-nav__branding i.fa-duck::before{content:"" !important;display:block !important;width:1em;height:1em;background:var(--duck-logo) center/contain no-repeat !important;transform:scale(1.18);transform-origin:50% 60%;}
 html body section.forum-category{background:var(--at-bg2) !important;border:1px solid var(--at-border) !important;border-radius:var(--at-radius) !important;overflow:hidden !important;box-shadow:0 3px 14px rgba(122,84,8,.14) !important;}
 html body section.panelV2,html body .panel{box-shadow:0 3px 14px rgba(122,84,8,.14) !important;}
+html body section.chatV2 .chatV2__railList{overflow-x:hidden !important;}
+html body section.chatV2 .chatV2__railButton.is-active{box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--at-accent) 50%,transparent) !important;}
+html body .random__media .media__title{color:#fff !important;-webkit-text-fill-color:#fff !important;}
+html body section.torrent-meta > .torrent-meta__backdrop{display:none !important;}
 @media (min-width:1200px){
 html body::before,html body::after{content:"";position:fixed;top:0;bottom:0;width:var(--layout-padding-x,7vw);z-index:-1;pointer-events:none;background:var(--duck-pond-l) left bottom/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);}
 html body::before{left:0;}
