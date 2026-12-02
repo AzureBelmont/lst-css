@@ -6,7 +6,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/lst-css
-   Version 1.3
+   Version 1.4
    Base    Site style must be set to "Galactic".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -5199,3 +5199,5 @@ html body img.chatV2__userIcon{border-radius:0 !important;object-fit:fill !impor
 html body tbody tr[class*="torrent-search--list__"]{overflow:visible !important;}
 html body tbody tr[class*="torrent-search--list__"]:hover{transform:none !important;}
 html body .top-nav__branding-mascot > i:not(.fa-duck),html body .top-nav__branding-mascot > i:not(.fa-duck)::before,html body .top-nav__branding-mascot > i:not(.fa-duck)::after{-webkit-text-fill-color:currentColor !important;}
+html body .torrent-upload-section:has(.provider-select){overflow:visible !important;z-index:3 !important;}
+html body .torrent-upload-section:has(.provider-select) > .torrent-upload-section__header{border-radius:calc(var(--at-radius) - 1px) calc(var(--at-radius) - 1px) 0 0 !important;}
