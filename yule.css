@@ -3713,3 +3713,5 @@ html body span.nav-tab--active__link{
   border-bottom-color: transparent !important;
   background: repeating-linear-gradient(135deg, #c8242b 0 5px, #f1ead8 5px 10px) left bottom / 100% 3px no-repeat !important;
 }
+html body .torrent-upload-section:has(.provider-select){overflow:visible !important;z-index:3 !important;}
+html body .torrent-upload-section:has(.provider-select) > .torrent-upload-section__header{border-top-left-radius:inherit !important;border-top-right-radius:inherit !important;}

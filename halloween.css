@@ -3675,3 +3675,5 @@ html body .top-nav__branding-mascot > i:not(.fa-duck)::before,
 html body .top-nav__branding-mascot > i:not(.fa-duck)::after{
   -webkit-text-fill-color: currentColor !important;
 }
+html body .torrent-upload-section:has(.provider-select){overflow:visible !important;z-index:3 !important;}
+html body .torrent-upload-section:has(.provider-select) > .torrent-upload-section__header{border-top-left-radius:inherit !important;border-top-right-radius:inherit !important;}
