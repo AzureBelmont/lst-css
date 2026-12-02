@@ -9,7 +9,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/lst-css
-   Version 0.1 preview
+   Version 0.2 preview
 
    Base    Site style must be set to "Light".
    Install Settings -> General -> External CSS Stylesheet
@@ -50,9 +50,9 @@
   --ctp-overlay2:  #8f6b30;
   --ctp-overlay1:  #a37d3c;
   --ctp-overlay0:  #b8924a;
-  --ctp-surface2:  #d4b05a;
-  --ctp-surface1:  #e6c876;
-  --ctp-surface0:  #f2dc98;
+  --ctp-surface2:  #e4c46c;
+  --ctp-surface1:  #f2da8c;
+  --ctp-surface0:  #f7e6ad;
   --ctp-base:      #fff1c2;
   --ctp-mantle:    #fffaeb;
   --ctp-crust:     #fbeec2;
@@ -82,13 +82,13 @@
   --quick-search-bg:               #fffaeb;
   --quick-search-result-hover-bg:  #fffaeb;
   --post-toolbar-bg:               #fffaeb;
-  --post-toolbar-hover-bg:         #f2dc98;
+  --post-toolbar-hover-bg:         #f7e6ad;
   --post-toolbar-hover-fg:         #c2410c;
   --top-nav-dropdown-menu-item-hover-bg: var(--at-accent-faint);
   --label-fg:                      #7a5a2c;
   --label-fg-active:               #7a5a2c;
   --paginate-bg:                   #fffaeb;
-  --paginate-bg-hover:             #f2dc98;
+  --paginate-bg-hover:             #f7e6ad;
   --paginate-fg:                   #7a5a2c;
   --data-table-tr-hover-bg:        rgba(194,65,12,0.06);
   --secondary-nav-tab-hover-text-decoration: underline #c2410c 2px;
@@ -177,7 +177,7 @@ article.quick-search__result:nth-child(odd) { background-color: #fbeec2 !importa
 article.quick-search__result:nth-child(even) { background-color: #fffaeb !important; }
 article.quick-search__result { border-bottom: 1px solid rgba(0, 0, 0, .15) !important; }
 article.quick-search__result:last-child { border-bottom: none !important; }
-article.quick-search__result:hover, article.quick-search__result:hover .quick-search__result-link, .quick-search__result-link:hover { background-color: #f2dc98 !important; }
+article.quick-search__result:hover, article.quick-search__result:hover .quick-search__result-link, .quick-search__result-link:hover { background-color: #f7e6ad !important; }
 .quick-search__results { background-color: #fff1c2 !important; border: 1px solid rgba(194,65,12,0.85) !important; border-top: none !important; border-radius: 0 0 var(--at-radius) var(--at-radius) !important; overflow-y: auto !important; overflow-x: hidden !important; }
 .quick-search__image { border: solid 1px var(--at-border) !important; box-sizing: border-box !important; width: 46px !important; height: 69px !important; border-radius: 6px !important; object-fit: cover !important; }
 .quick-search__result-name { font-weight: 600 !important; font-size: 14px !important; }
@@ -234,7 +234,7 @@ html body .panel__tab { color: var(--at-text-dim) !important; border-bottom: 2px
 html body .panel__tab:hover { color: var(--at-text2) !important; }
 html body .panel__tab--active, html body .panel__tab--active:hover { color: var(--at-accent) !important; border-bottom-color: var(--at-accent) !important; }
 html body .panel__header .panel__heading, html body .panel__header .panel__heading--centered { background-color: transparent !important; border: none !important; box-shadow: none !important; }
-article.chatbox-message { background-color: #fbeec2 !important; position: relative !important; transition: background-color 0.15s ease; border-radius: 0 !important; padding: 5px 8px 5px 0 !important; margin: 0 !important; gap: 0px 8px !important; grid-template-columns: 40px auto 1fr auto !important; align-items: start !important; border-bottom: 1px dashed #e6c876 !important; }
+article.chatbox-message { background-color: #fbeec2 !important; position: relative !important; transition: background-color 0.15s ease; border-radius: 0 !important; padding: 5px 8px 5px 0 !important; margin: 0 !important; gap: 0px 8px !important; grid-template-columns: 40px auto 1fr auto !important; align-items: start !important; border-bottom: 1px dashed #f2da8c !important; }
 article.chatbox-message::before { display: none !important; }
 article.chatbox-message:hover { background-color: rgba(194,65,12,0.02) !important; }
 .chatbox-message__menu { position: absolute !important; right: 0 !important; top: 4px !important; }
@@ -261,7 +261,7 @@ i.fa-star.text-gold { color: var(--torrent-row-freeleech-fg, #ffb800) !important
 .data-table thead th, .data-table thead td, .torrent-search--list__no-poster-headers th, .torrent-search--list__no-poster-headers td { background-color: var(--at-bg3) !important; color: var(--at-text2) !important; font-size: 11px !important; font-weight: 600 !important; letter-spacing: .08em !important; text-transform: uppercase !important; }
 .data-table > tr > td, .data-table > thead > tr > td, .data-table > tbody > tr > td,
 .data-table > tr > th, .data-table > thead > tr > th, .data-table > tbody > tr > th { border-bottom: none !important; }
-.data-table tbody tr:hover td { background-color: #f2dc98 !important; }
+.data-table tbody tr:hover td { background-color: #f7e6ad !important; }
 .data-table td { }
 td { background-color: var(--at-bg2) !important; }
 tr:nth-child(even) td { background-color: var(--at-bg3) !important; }
@@ -299,7 +299,7 @@ tr.torrent-search--list__sticky-row .torrent-search--list__name > a:first-child 
 search.compact-search, .compact-search, .compact-search__visible-default, .torrent-search__filters, [class*="compact-search"] { background-color: var(--at-bg2) !important; border-color: var(--at-border) !important; }
 [class*="compact-search"] p.form__group, [class*="compact-search"] .form__group, [class*="torrent-search"] .form__group { background-color: transparent !important; }
 [class*="compact-search"] .form__text, [class*="compact-search"] input.form__text, [class*="torrent-search"] input { background-color: #fffaeb !important; border-color: var(--at-border) !important; color: var(--at-text) !important; }
-[class*="compact-search"] input.form__text:focus, [class*="torrent-search"] input:focus { background-color: #e6c876 !important; border-color: rgba(194,65,12,0.4) !important; }
+[class*="compact-search"] input.form__text:focus, [class*="torrent-search"] input:focus { background-color: #f2da8c !important; border-color: rgba(194,65,12,0.4) !important; }
 p.form__group { background-color: transparent !important; }
 article.torrent-card, .torrent-card { background-color: var(--at-bg2) !important; border: 1px solid var(--at-border) !important; border-radius: var(--at-radius) !important; }
 .torrent-card:hover { border-color: rgba(194,65,12,0.35) !important; }
@@ -318,7 +318,7 @@ article.topic-listing { grid-template-columns: 95px 1fr repeat(3, auto) !importa
 .topic-listing__item--unread .topic-listing__link { color: var(--at-text) !important; font-weight: 600 !important; }
 .topic-listing__item--read .topic-listing__link { color: var(--at-text2) !important; }
 li.topic-listings__item { background-color: var(--at-bg2) !important; border-bottom: 1px solid var(--at-border) !important; }
-li.topic-listings__item:hover { background-color: #f2dc98 !important; }
+li.topic-listings__item:hover { background-color: #f7e6ad !important; }
 li.subforum-listings__item { background-color: var(--at-bg2) !important; border-bottom: 1px solid var(--at-border) !important; }
 li.subforum-listings__item:nth-child(even) { background-color: var(--at-bg3) !important; }
 li.subforum-listings__item:hover { border-left: 3px solid var(--at-accent) !important; }
@@ -335,7 +335,7 @@ article.article-preview { background-color: #fffaeb !important; border: 1px soli
 nav.pagination { background-color: var(--at-bg2) !important; border: 1px solid var(--at-border) !important; border-radius: var(--at-radius) !important; overflow: hidden !important; }
 .pagination__link, a.pagination__link, li.pagination__previous, li.pagination__next, li.pagination__ellipsis, .pagination__previous, .pagination__next { background-color: var(--at-bg2) !important; color: var(--at-text2) !important; border-color: var(--at-border) !important; }
 a.pagination__next, a.pagination__previous { color: var(--at-text2) !important; }
-.pagination__link:hover, a.pagination__link:hover, li.pagination__next:hover, li.pagination__previous:hover, a.pagination__next:hover, a.pagination__previous:hover { background-color: #f2dc98 !important; color: var(--at-accent) !important; }
+.pagination__link:hover, a.pagination__link:hover, li.pagination__next:hover, li.pagination__previous:hover, a.pagination__next:hover, a.pagination__previous:hover { background-color: #f7e6ad !important; color: var(--at-accent) !important; }
 li.pagination__current, .pagination__current { background-color: var(--at-bg3) !important; color: var(--at-accent) !important; border-color: var(--at-accent-faint) !important; font-weight: 600 !important; }
 li.pagination__previous--disabled, li.pagination__next--disabled { background-color: var(--at-bg2) !important; color: var(--at-text3) !important; opacity: 0.7 !important; }
 li.pagination__previous--disabled:hover, li.pagination__next--disabled:hover { background-color: var(--at-bg2) !important; color: var(--at-text3) !important; cursor: default !important; }
@@ -385,7 +385,7 @@ input.form__text { border-color: rgba(74,52,24,0.17); }
 .panel__actions input.form__text,
 .panelV2 .form__group input.form__text { background-color: #fffaeb !important; border: 1px solid rgba(74,52,24,0.07) !important; color: var(--at-text) !important; appearance: none !important; -webkit-appearance: none !important; }
 .panel__actions input.form__text:focus,
-.panelV2 .form__group input.form__text:focus { background-color: #e6c876 !important; border-color: rgba(194,65,12,0.4) !important; outline: none !important; }
+.panelV2 .form__group input.form__text:focus { background-color: #f2da8c !important; border-color: rgba(194,65,12,0.4) !important; outline: none !important; }
 .vscomp-wrapper, .vscomp-ele-wrapper, .vscomp-toggle-button { background-color: var(--at-bg2) !important; border: 1px solid var(--at-border) !important; border-radius: 6px !important; color: var(--at-text2) !important; }
 .vscomp-toggle-button:hover { border-color: rgba(194,65,12,0.45) !important; }
 .vscomp-value { color: var(--at-text2) !important; }
@@ -418,11 +418,11 @@ input.form__text { border-color: rgba(74,52,24,0.17); }
 .swal2-confirm { background-color: var(--at-accent) !important; color: #fff1c2 !important; font-weight: 600 !important; border-radius: 8px !important; }
 .swal2-deny, .swal2-cancel { background-color: var(--at-bg3) !important; color: var(--at-text2) !important; border-radius: 8px !important; }
 .mediahub-card { background-color: var(--at-bg2) !important; }
-.mediahub-card:hover { background-color: #f2dc98 !important; }
+.mediahub-card:hover { background-color: #f7e6ad !important; }
 .collectible-card { background-color: var(--at-bg2) !important; }
-.collectible-card:hover { background-color: #f2dc98 !important; }
+.collectible-card:hover { background-color: #f7e6ad !important; }
 .playlists__playlist { background-color: var(--at-bg2) !important; }
-.playlists__playlist:hover { background-color: #f2dc98 !important; }
+.playlists__playlist:hover { background-color: #f7e6ad !important; }
 .playlists__playlist-image--none { background-color: var(--at-bg3) !important; }
 .torrent-search--grouped__dropdown { background-color: var(--at-bg2) !important; }
 .torrent-search--grouped__dropdown table { border: none !important; }
@@ -560,7 +560,7 @@ a[style*="color:#95A5A6"],a[style*="color: #95A5A6"] { color: #95A5A6 !important
 .post__permalink:hover, .post__edit:hover, .post__quote:hover, .post__delete-button:hover { color: var(--at-accent) !important; background-color: var(--at-bg3) !important; }
 .post__tip-input, .post__tip-input:focus { border: none !important; border-radius: 2px !important; }
 .post__content.bbcode-rendered, .post__header, .comment__content.bbcode-rendered, .comment__header, .rating__header { background-color: #fbeec2; }
-.bbcode-rendered.bbcode-rendered blockquote { background-color: #f2dc98 !important; border: 2px dotted #e6c876 !important; }
+.bbcode-rendered.bbcode-rendered blockquote { background-color: #f7e6ad !important; border: 2px dotted #f2da8c !important; }
 .page__torrent--create .sidebar2 .panel__body a[href*="/wikis/"],
 .page__user-profile--show .data-table tfoot a[href*="/tickets"] { color: var(--at-accent) !important; text-decoration: none !important; transition: color .15s, text-shadow .15s !important; }
 .page__torrent--create .sidebar2 .panel__body a[href*="/wikis/"]:hover,
@@ -683,7 +683,7 @@ tr.torrent-search--list__sticky-row:hover td {
   background-color: transparent !important;
 }
 tr.torrent-search--list__sticky-row:hover {
-  background-color: #f2dc98 !important;
+  background-color: #f7e6ad !important;
 }
 li.top-nav__dropdown ul li i.fas,
 li.top-nav__dropdown ul li i.far,
@@ -902,7 +902,7 @@ i.category__icon { color: var(--at-accent) !important; }
 .page__event--index [class*="event"] > a:hover,
 .page__event--index .panel__body > div > a:hover {
   border-color: rgba(194,65,12,0.3) !important;
-  background-color: #f2dc98 !important;
+  background-color: #f7e6ad !important;
 }
 @media (max-width: 1100px) {
 .top-nav--left__dropdown,
@@ -3989,7 +3989,7 @@ html body ::selection{background:rgba(255,201,40,.55);color:#3a2810;}
 html body nav.top-nav{background:linear-gradient(180deg,#ffe58a 0%,#fbd052 100%) !important;border-bottom:1px solid #dba92c !important;box-shadow:0 2px 10px rgba(122,84,8,.2) !important;}
 html body .secondary-nav{background:#ffeaa6 !important;background-color:#ffeaa6 !important;border-bottom:1px solid rgba(160,112,20,.28) !important;}
 html body .footer,html body footer{background:#ffe9a2 !important;background-color:#ffe9a2 !important;border-top:1px solid #dba92c !important;}
-html body a.top-nav__branding i.fa-duck{font-weight:900 !important;color:var(--duck-yolk) !important;-webkit-text-fill-color:var(--duck-yolk) !important;background:none !important;-webkit-text-stroke:1.4px #6b4a12;paint-order:stroke fill;filter:drop-shadow(0 1px 0 rgba(107,74,18,.35));}
+html body nav.top-nav a.top-nav__branding i.fa-duck,html body footer i.fa-duck{font-weight:900 !important;color:var(--duck-yolk) !important;-webkit-text-fill-color:var(--duck-yolk) !important;filter:drop-shadow(1px 0 0 #6b4a12) drop-shadow(-1px 0 0 #6b4a12) drop-shadow(0 1px 0 #6b4a12) drop-shadow(0 -1px 0 #6b4a12);}
 html body section.panelV2,html body .panel{box-shadow:0 3px 14px rgba(122,84,8,.14) !important;}
 @media (min-width:1200px){
 html body::before,html body::after{content:"";position:fixed;top:0;bottom:0;width:var(--layout-padding-x,7vw);z-index:-1;pointer-events:none;background:var(--duck-pond-l) left bottom/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);}
