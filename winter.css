@@ -3675,3 +3675,44 @@ html body article.post > aside.post__aside > .post__figure{grid-row:1 / span 2 !
 html body article.post > aside.post__aside > .user-tag{grid-column:2 / -1 !important;grid-row:1 !important;min-width:0 !important;}
 html body article.post > aside.post__aside > :is(.post__author-topics,.post__author-posts){min-width:0 !important;gap:6px !important;}
 }
+@media screen and (max-width:1024px){
+html body nav.secondary-nav > ul.nav-tabsV2:not(:has(.nav-tab-menu__items)){max-width:100% !important;overflow-x:auto !important;overflow-y:hidden !important;justify-content:flex-start !important;scrollbar-width:none !important;overscroll-behavior-x:contain;}
+html body nav.secondary-nav > ul.nav-tabsV2:not(:has(.nav-tab-menu__items))::-webkit-scrollbar{display:none;}
+html body nav.secondary-nav > ul.nav-tabsV2:not(:has(.nav-tab-menu__items)) > li{flex:none !important;}
+html body nav.secondary-nav > ul.nav-tabsV2:not(:has(.nav-tab-menu__items)) > li:first-child{margin-left:auto !important;}
+html body nav.secondary-nav > ul.nav-tabsV2:not(:has(.nav-tab-menu__items)) > li:last-child{margin-right:auto !important;}
+html body nav.secondary-nav > ul.nav-tabsV2:has(.nav-tab-menu__items){max-width:100% !important;flex-wrap:wrap !important;justify-content:center !important;position:relative !important;}
+html body nav.secondary-nav > ul.nav-tabsV2:has(.nav-tab-menu__items) > li{position:static !important;}
+html body nav.secondary-nav > ul.nav-tabsV2 .nav-tab-menu__items{top:100% !important;left:0 !important;right:0 !important;margin-left:auto !important;margin-right:auto !important;width:max-content !important;max-width:100% !important;transform:none !important;}
+}
+@media screen and (max-width:767px){
+html body h3.torrent-search-row__name{display:flex !important;align-items:flex-start !important;gap:6px !important;white-space:normal !important;overflow:visible !important;}
+html body h3.torrent-search-row__name > a{min-width:0 !important;flex:1 1 auto !important;overflow-wrap:anywhere !important;}
+html body h3.torrent-search-row__name > button.torrent-search-row__menu-btn{flex:none !important;margin-left:0 !important;}
+}
+@media screen and (max-width:767px){
+html body .playlist__torrents{grid-template-columns:minmax(0,1fr) !important;}
+html body .playlist__torrent-container{min-width:0 !important;}
+html body .playlist__torrent-container > article.torrent-card{width:100% !important;}
+html body article.torrent-card{min-width:0 !important;height:auto !important;grid-template-columns:147px minmax(0,1fr) !important;grid-template-rows:minmax(40px,auto) 220px minmax(40px,auto) !important;}
+html body article.torrent-card .torrent-card__figure{width:147px !important;margin:0 !important;}
+html body article.torrent-card .torrent-card__image{width:147px !important;height:220px !important;object-fit:contain !important;}
+html body article.torrent-card > .torrent-card__header{height:auto !important;min-height:40px !important;white-space:normal !important;gap:10px !important;}
+html body article.torrent-card > .torrent-card__header > .torrent-card__left-header{white-space:normal !important;min-width:0 !important;flex:1 1 auto !important;overflow-wrap:anywhere !important;}
+html body article.torrent-card > .torrent-card__header > .torrent-card__left-header > *{white-space:normal !important;}
+html body article.torrent-card > .torrent-card__header > .torrent-card__right-header{flex:none !important;}
+html body article.topic-item .topic-item__meta{flex-wrap:wrap !important;row-gap:4px !important;min-width:0 !important;}
+html body article.topic-item .topic-item__meta > *{min-width:0 !important;max-width:100% !important;}
+html body .torrent-reviews__item .reviews__rating{max-width:100% !important;white-space:normal !important;}
+html body .torrent-reviews__item .reviews__work-link{min-width:0 !important;white-space:normal !important;}
+html body .torrent-reviews__item .reviews__work-link-anchor{white-space:normal !important;overflow-wrap:anywhere !important;}
+html body .bets-page__list{overflow-x:auto !important;-webkit-overflow-scrolling:touch;}
+html body .panelV2:has(> table.data-table),html body .panel__body:has(> table.data-table){overflow-x:auto !important;}
+html body .panel__body > ul.nav-tabsV2{max-width:100% !important;overflow-x:auto !important;overflow-y:hidden !important;justify-content:flex-start !important;scrollbar-width:none !important;overscroll-behavior-x:contain;}
+html body .panel__body > ul.nav-tabsV2::-webkit-scrollbar{display:none;}
+html body .panel__body > ul.nav-tabsV2 > li{flex:none !important;}
+html body .form__group > label.form__label--floating{max-width:calc(100% - 24px) !important;overflow:hidden !important;text-overflow:ellipsis !important;}
+html body .roulette-casino .roulette-table{max-width:100% !important;overflow-x:auto !important;overflow-y:hidden !important;-webkit-overflow-scrolling:touch;}
+html body .roulette-casino .roulette-casino__dock-actions{flex-wrap:wrap !important;}
+html body .roulette-casino .roulette-casino__dock-actions > *{min-width:0 !important;flex:1 1 120px !important;}
+}
