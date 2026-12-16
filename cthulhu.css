@@ -5,7 +5,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/lst-css
-   Version 1.8
+   Version 1.9
    Base    Site style must be set to "Galactic".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -4886,6 +4886,7 @@ html body section.blocks__featured ul.featured-carousel{
 }
 html body section.blocks__featured li.featured-carousel__slide{
   scroll-snap-align: start !important;
+  min-width: min(322px,100%) !important;
   display: flex !important;
   flex-direction: column !important;
   overflow: hidden !important;
