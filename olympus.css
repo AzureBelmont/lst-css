@@ -3643,3 +3643,4 @@ html body .roulette-casino .roulette-table{max-width:100% !important;overflow-x:
 html body .roulette-casino .roulette-casino__dock-actions{flex-wrap:wrap !important;}
 html body .roulette-casino .roulette-casino__dock-actions > *{min-width:0 !important;flex:1 1 120px !important;}
 }
+html body li.featured-carousel__slide{min-width:min(320px,100%) !important;}
