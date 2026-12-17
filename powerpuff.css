@@ -3998,3 +3998,4 @@ html body h3.similar-torrent-row__name > a{white-space:normal !important;overflo
 html body .request-hero__stats > .request-stat{padding-left:8px !important;padding-right:8px !important;}
 html body .request-hero__stats .request-stat__value{font-size:16px !important;}
 }
+html body .post__datetime::before{font-family:"Font Awesome 6 Pro" !important;}
