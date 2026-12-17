@@ -3670,3 +3670,9 @@ html body .roulette-casino .roulette-casino__dock-actions{flex-wrap:wrap !import
 html body .roulette-casino .roulette-casino__dock-actions > *{min-width:0 !important;flex:1 1 120px !important;}
 }
 html body li.featured-carousel__slide{min-width:min(320px,100%) !important;}
+@media screen and (max-width:767px){
+html body h3.similar-torrent-row__name{min-width:0 !important;}
+html body h3.similar-torrent-row__name > a{white-space:normal !important;overflow:visible !important;text-overflow:clip !important;overflow-wrap:anywhere !important;}
+html body .request-hero__stats > .request-stat{padding-left:8px !important;padding-right:8px !important;}
+html body .request-hero__stats .request-stat__value{font-size:16px !important;}
+}
