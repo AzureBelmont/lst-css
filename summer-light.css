@@ -4103,3 +4103,4 @@ html body .request-hero__stats > .request-stat{padding-left:8px !important;paddi
 html body .request-hero__stats .request-stat__value{font-size:16px !important;}
 }
 html body .post__datetime::before{font-family:"Font Awesome 6 Pro" !important;}
+html body .meta__actions > ul.meta__dropdown,html body .torrent-meta__actions > .torrent-meta__dropdown{top:32px !important;}
