@@ -6,7 +6,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/lst-css
-   Version 1.14
+   Version 1.15
    Base    Site style must be set to "Galactic".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -5271,4 +5271,7 @@ html body .post__datetime::before{font-family:"Font Awesome 6 Pro" !important;}
 @media (min-width:1201px){
 html body section.blocks__top-torrents table.data-table:not(:has(td.torrent-search--list__buttons > div > :nth-child(3))) tr.torrent-search--list__no-admin-row{grid-template-columns:60px 1fr 100px 60px 100px 50px 50px 50px 120px !important;}
 html body section.blocks__top-torrents tr.torrent-search--list__no-admin-row .torrent-badges{justify-content:flex-start !important;}
+}
+@media (min-width:1400px){
+html body .top-nav__icon-bar > li.top-nav__dropdown > ul.top-nav__dropdown-menu{top:42px !important;}
 }
