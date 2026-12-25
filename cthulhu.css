@@ -5,7 +5,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/lst-css
-   Version 1.17
+   Version 1.18
    Base    Site style must be set to "Galactic".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -5307,4 +5307,8 @@ html body main.page__home section.blocks__top-torrents table.data-table tr.torre
 }
 @media (min-width:1400px){
 html body .top-nav__icon-bar > li.top-nav__dropdown > ul.top-nav__dropdown-menu{top:42px !important;}
+}
+@media (max-width:767px){
+html body > header:has(> nav.top-nav.mobile){max-height:100vh !important;max-height:100dvh !important;overflow-x:hidden !important;overflow-y:auto !important;scrollbar-width:none !important;}
+html body > header > nav.top-nav.mobile{position:relative !important;max-height:none !important;overflow:visible !important;}
 }
