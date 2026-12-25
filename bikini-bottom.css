@@ -4022,3 +4022,7 @@ html body .request-hero__stats .request-stat__value{font-size:16px !important;}
 }
 html body .post__datetime::before{font-family:"Font Awesome 6 Pro" !important;}
 html body .meta__actions > ul.meta__dropdown,html body .torrent-meta__actions > .torrent-meta__dropdown{top:32px !important;}
+@media (max-width:767px){
+html body > header:has(> nav.top-nav.mobile){max-height:100vh !important;max-height:100dvh !important;overflow-x:hidden !important;overflow-y:auto !important;scrollbar-width:none !important;}
+html body > header > nav.top-nav.mobile{position:relative !important;max-height:none !important;overflow:visible !important;}
+}
