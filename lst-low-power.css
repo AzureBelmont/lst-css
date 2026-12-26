@@ -1,0 +1,3 @@
+/* LST low power 0.1 - add-on for old or slow graphics hardware. Use it as your custom CSS on top of any LST style. It removes background blur (dialogs, menus, toolbars) and stops the decorations that animate all the time (rainbow logo, duck, advent icon, progress-bar shimmer). Nothing else changes. */
+*,*::before,*::after,::backdrop{-webkit-backdrop-filter:none !important;backdrop-filter:none !important;}
+.top-nav__branding,.top-nav__site-logo,.top-nav__branding-mascot .fa-duck,.top-nav__advent,.progress-bar::before{animation:none !important;}
